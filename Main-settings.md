@@ -1,0 +1,9 @@
+- Configure number of abilities to display
+- Rotate the images that are displayed
+- Clear the logger window when your character exits combat
+- When your character has not performed anything, configure a timeout of inactivity which would then clear the logger window
+- Hide or show the Ability text, next to the Ability icon
+- Change the font and font size of the ability text, including importing custom fonts
+- Hide or show abilities activated by your companions and distinct them between your own abilities with a custom border colour
+- Change the logger background window colour for easier integration into OBS/Open Broadcaster Software/OBS Studio
+- Load in a combat log file and enable a demo mode, so that you can explain or demo a rotation without needing to do it.
