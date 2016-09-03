@@ -1,3 +1,1 @@
-Welcome to the swtor-caster wiki!
-
-
+SWTOR Caster uses Microsoft .NET Framework 4.6. If you're on Windows 8 or 10, you will most likely already have this installed. However the setup should also take care of this for you.
